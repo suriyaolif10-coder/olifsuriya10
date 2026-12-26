@@ -1,6 +1,6 @@
 # Where these skills come from
 
-Installed 2026-12-26 from GitHub at the commits below. All six are MIT; each folder keeps its LICENSE.
+Installed 2026-12-26 from GitHub at the commits below. All are MIT except `video-shotcraft` (Apache-2.0); each folder keeps its LICENSE.
 
 | Folder | Source | Commit | Changed here |
 | --- | --- | --- | --- |
